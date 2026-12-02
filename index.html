@@ -288,6 +288,8 @@
         min-height: 150px;
         max-width: 550px;
         gap: 30px;
+        position: relative;
+        z-index: 0;
       }
 
       .grid-item-hero {
@@ -299,7 +301,9 @@
 
       .rotateworld {
         rotate: -7.42deg;
-        z-index: -1;
+        position: relative;
+        z-index: -05;
+        top: -450px;
       }
     </style>
   </head>
@@ -339,10 +343,10 @@
       <h2>THE WORLD</h2>
       <div class="container2">
         <div class="grid-item-content" style="display:">
+          <img src="havensheet.png" alt="description of image" width="550">
           <div class="rotateworld"><svg width="550" height="440" xmlns="http://www.w3.org/2000/svg">
               <rect width="550" height="440" x="10" y="10" rx="0" ry="0" fill="#883BF4" />
             </svg></div>
-          <img src="city.png" alt="description of image">
         </div>
         <div class="grid-item-content">
           <p>A long time ago, humans evolved, and now majority of this world’s population are born with superpowers. First, villains had emerged from the fray, but heroes had countered them soon after, developing into a recognized field for the purpose of making the world a better place.</p>
