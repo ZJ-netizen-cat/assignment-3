@@ -38,6 +38,8 @@
         font-style: normal;
         font-size: 4em;
         color: #883BF4;
+        display: inline;
+        margin-bottom: 100px;
       }
 
       h3 {
@@ -185,25 +187,6 @@
         font-weight: 600;
       }
 
-      .button a {
-        background-color: #883BF4;
-        border: none;
-        color: white;
-        padding: 15px 32px;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block;
-        font-size: 16px;
-        cursor: pointer;
-      }
-
-      .button a:hover {
-        background-color: white;
-        color: #883BF4;
-        border: 3px solid #883BF4;
-        font-weight: 600;
-      }
-
       .containernav {
         background-color: #211E1F;
         width: 100%;
@@ -253,28 +236,18 @@
         margin-bottom: 100px;
       }
 
-      .container3 {
-        display: grid;
-        grid-template-columns: auto auto auto;
-        gap: 100px;
-        align-items: center;
-        max-width: 1200px;
-        margin-bottom: 100px;
-      }
-
       .grid-item-content {
         min-height: 150px;
         max-width: 550px;
         gap: 30px;
+        margin-bottom: 100px;
       }
 
-      .grid-item-hero {
-        background-color: white;
-        min-height: 150px;
-        padding: 30px;
-        gap: 30px;
-        text-align: center;
+      .line {
+        position: relative;
+        top: 30px;
       }
+      
     </style>
   </head>
   <body>
@@ -302,7 +275,8 @@
       <h1>STORY</h1>
     </div>
     <div class="containerbody">
-      <h2>SUMMARY</h2>
+      <h2 style="margin-right:100px;">SUMMARY</h2>
+      <img class="line" src="rightline.png" alt="description of image" width="660">
       <div class="container2">
         <div class="grid-item-content">
         <h3>A long time ago, humans evolved, and now majority of this world’s population are born with powers.</h3>
