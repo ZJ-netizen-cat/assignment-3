@@ -38,6 +38,8 @@
         font-style: normal;
         font-size: 4em;
         color: #D62A27;
+        display: inline-block;
+        margin-bottom: 100px;
       }
 
       h3 {
@@ -63,6 +65,7 @@
         width: 1440px;
         background-color: #211E1F;
         position: fixed;
+        z-index: 1;
       }
 
       nav ul {
@@ -195,25 +198,6 @@
         font-weight: 600;
       }
 
-      /*.button a {
-        background-color: #883BF4;
-        border: none;
-        color: white;
-        padding: 15px 32px;
-        text-align: center;
-        text-decoration: none;
-        display: inline-block;
-        font-size: 16px;
-        cursor: pointer;
-      }
-
-      .button a:hover {
-        background-color: white;
-        color: #883BF4;
-        border: 3px solid #883BF4;
-        font-weight: 600;
-      }*/
-
       .containernav {
         background-color: #211E1F;
         width: 100%;
@@ -249,7 +233,8 @@
         margin-right: 120px;
         max-width: 1200px;
         grid-template-columns: 50% 50%;
-        gap: 100px;
+        column-gap: 100px;
+        row-gap: 30px;
         align-content: center;
         margin-bottom: 100px;
       }
@@ -295,7 +280,13 @@
       .skill {
         display: block;
         clear: both;
-      }     
+      }
+      
+       .line {
+        position: relative;
+        top: 20px;
+         z-index: 0;
+      }
       
       #hero {
         display: block;
@@ -340,7 +331,7 @@
           <h4 style="background-color:#D62A27">BRAWLER</h4>
         </div>
       </div>
-      <h1>HAVEN</h1>
+      <h1 style="color:#211E1F">HAVEN</h1>
       <h4 id="hero">HERO NAME</h4>
       <h3 id="sub" style="font-size:4em;text-align:right;">BASTION</h3>
     </div>
@@ -348,24 +339,18 @@
       <div class="containersub">
         <h3 style="color:#FFD1C2">The embodiment of a true hero</h3>
       </div>
-      <h2>ABOUT</h2>
+      <h2 style="margin-right:90">ABOUT</h2>
+      <img class="line" src="redrightline.png" alt="description of image">
       <div class="container2">
         <div class="grid-item-content">
           <h4>POWER</h4>
-          <div class="skill">
-            <p>None</p>
-          </div>
+            <p class="skill">None</p>
           <h4>ABILITIES</h4>
-          <div class="skill">
-            <p>Various forms of martial arts (boxing, judo, taekwondo, etc.), mean right hook</p>
-          </div>
+            <p class="skill">Various forms of martial arts (boxing, judo, taekwondo, etc.), mean right hook</p>
           <h4>LIKES</h4>
-          <div class="skill">
-           <p>Training, jewelry (particularly earrings), cool jackets, big plushies</p></div>
+           <p class="skill">Training, jewelry (particularly earrings), cool jackets, big plushies</p>
           <h4>DISLIKES</h4>
-          <div class="skill">
-          <p>Carelessness, being alone, cooking</p>
-          </div>
+          <p class="skill">Carelessness, being alone, cooking</p>
         </div>
         <div class="grid-item-content" style="align-content:center">
           <img src="city.png" alt="description of image" width="550">
@@ -377,7 +362,8 @@
       <p>Although she leans towards more brutal methods by necessity, she heavily disapproves of unnecessary violence, using her fists as a last resort. Haven can be selfish at times, prioritizing her own goals over anything else, and will fight all-out for it, since she thinks it is the better outcome, so thank god that it usually is.</p>
     </div>
     <div class="containerbody">
-      <h2 style="text-align:right">BACKSTORY</h2>
+      <img class="line" src="redleftline.png" alt="description of image">
+      <h2 style="text-align:right;margin-left:80">BACKSTORY</h2>
       <div class="container2">
         <div class="grid-item-content">
           <h3>When her powers fail to manifest as a child,</h3>
@@ -400,7 +386,8 @@
       </div>
     </div>
     <div class="container1">
-      <h2>RELATIONSHIPS</h2>
+      <h2 style="margin-right:90">RELATIONSHIPS</h2>
+      <img class="line" src="redrightlinesmall.png" alt="description of image">
       <div class="container2">
         <a href="violet.html">
           <div class="grid-item-hero" style="border:3px solid #883BF4">
