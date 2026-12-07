@@ -38,6 +38,8 @@
         font-style: normal;
         font-size: 4em;
         color: #883BF4;
+        display: inline-block;
+        margin-bottom: 100px;
       }
 
       h3 {
@@ -54,6 +56,7 @@
         color: white;
         font-weight: 600;
         padding: 10px 15px;
+        display: inline;
       }
 
       nav {
@@ -221,23 +224,15 @@
 
       .containertitle {
         background-color: #AFAFAF;
-        background-image: url("city.png");
+        background-image: url("cover.png");
+        background-size: cover;
+        background-repeat: no-repeat;
         padding-top: 200px;
         padding-bottom: 20px;
         margin-bottom: 100px;
         width: 100%;
       }
-
-      .containerbody {
-        background-image: url("city.png");
-        padding-top: 100px;
-        padding-bottom: 100px;
-        margin-bottom: 100px;
-        padding-left: 120px;
-        padding-right: 120px;
-        color: white;
-      }
-
+      
       .containersub {
         padding: 0.1px;
         background-color: #211E1F;
@@ -258,8 +253,10 @@
         max-width: 1200px;
         grid-template-columns: 50% 50%;
         column-gap: 100px;
+        row-gap: 30px;
         align-content: center;
         margin-bottom: 100px;
+        margin-top: 100px;
       }
 
       .container3 {
@@ -306,6 +303,17 @@
       .rotateworld {
         rotate: -7.42deg;
         z-index: -1;
+      }
+      
+      .skill {
+        display: block;
+        clear: both;
+      }
+      
+       .line {
+        position: relative;
+        top: 20px;
+         z-index: 0;
       }
     </style>
   </head>
@@ -366,7 +374,7 @@
           <img src="riddle.png" alt="description of image" width="333">
         </div>
         <div class="grid-item-content" style="border:3px solid #883BF4">
-          <img src="cover.png" alt="description of image" width="333">
+          <img src="uwffc.png" alt="description of image" width="333">
         </div>
         <div class="grid-item-content" style="border:3px solid #F3D13A">
           <img src="halloween.png" alt="description of image" width="333">
