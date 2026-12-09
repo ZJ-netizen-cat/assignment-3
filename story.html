@@ -12,7 +12,7 @@
         font-size: 16px;
       }
 
-       body {
+      body {
         font-family: "Sofia Sans", sans-serif;
         font-optical-sizing: auto;
         font-weight: 400;
@@ -52,13 +52,20 @@
         color: #883BF4;
       }
 
-     nav {
+      nav {
         width: 1440px;
         background-color: #211E1F;
         position: fixed;
         z-index: 1;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      */
       nav ul {
         margin-left: 120px;
         margin-right: 120px;
@@ -98,7 +105,14 @@
         font-style: normal;
         font-size: 1.5em;
       }
-      
+
+      /*
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      */
       .dropbtn {
         background-color: #211E1F;
         color: white;
@@ -147,7 +161,14 @@
         background-color: #883BF4
       }
 
-       footer {
+      /*
+      Code copied from: https://www.w3schools.com/tags/tag_footer.asp
+Author: W3Schools
+Name: HTML <footer> Tag
+Description: How to use the footer tag in HTML
+Date retrieved: Nov 20, 2026
+      */
+      footer {
         display: grid;
         grid-template-columns: auto auto;
         gap: auto;
@@ -193,13 +214,32 @@
       }
 
       .containertitle {
-        background-image: url("city.png");
+        /*
+      Code copied from: https://www.w3schools.com/css/css_background_image.asp
+Author: W3Schools
+Name: CSS Background Image
+Description: How to set images as a background
+Date retrieved: Dec 1, 2026
+      */
+        background-image: url("title.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        /*
+      Code copied from: https://blog.jim-nielsen.com/2025/background-image-opacity-css/
+Author: Jim Nielsen
+Name: Background Image Opacity in CSS
+Description: How to change the opacity of a background image
+Date retrieved: Dec 8, 2026
+      */
+        background-color: rgba(255, 255, 255, 0.4);
+        background-blend-mode: lighten;
+        max-width: 1440px;
         padding-top: 100px;
         margin-bottom: 100px;
         width: 100%;
         height: 720px;
       }
-      
+
       .containersub {
         padding: 0.1px;
         background-color: #211E1F;
@@ -208,7 +248,7 @@
       }
 
       .containerbody {
-        background-image: url("city.png");
+        background-color: #211E1F;
         padding-top: 100px;
         padding-bottom: 100px;
         margin-bottom: 100px;
@@ -245,17 +285,30 @@
         position: relative;
         top: 30px;
       }
-      
     </style>
   </head>
   <body>
     <div class="containernav">
+      <!--
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      -->
       <nav>
         <ul>
           <div id="name">
             <li style="float:left" body="font-family:Audiowide">DAYBREAK</li>
           </div>
           <li><a href="https://www.w3schools.com/css/tryit.asp?filename=trycss_navbar_horizontal_flex">ABOUT</a></li>
+          <!--
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      -->
           <div class="dropdown">
             <li id="myBtn" class="dropbtn">CAST</li>
             <div id="myDropdown" class="dropdown-content">
@@ -274,20 +327,20 @@
     </div>
     <div class="containerbody">
       <h2 style="margin-right:100px;">SUMMARY</h2>
-      <img class="line" src="rightline.png" alt="description of image" width="660">
+      <img class="line" src="rightline.png" alt="purple line with a diamond on the right end" width="660">
       <div class="container2">
         <div class="grid-item-content">
-        <h3>A long time ago, humans evolved, and now majority of this world’s population are born with powers.</h3>
+          <h3>A long time ago, humans evolved, and now majority of this world’s population are born with powers.</h3>
           <p>First, villains had emerged from the fray, using their powers for evil, but heroes had countered them soon after, developing into a recognized industry for the purpose of making the world a better place. Programs were created to train potential heroes, open to anyone willing to join, or so they say.</p>
         </div>
-        <div class="grid-item-content">
-          <p>f</p>
+        <div class="grid-item-content" style="align-content:center;margin-left:100">
+          <img src="havenchibi.png" alt="chibi version of the character Haven with red hair and jacket, fist pumping and grinning" height="400">
+        </div>
+        <div class="grid-item-content" style="align-content:center;margin-left:90">
+          <img src="violetchibi.png" alt="chibi version of the character Violet with black hair and purple top, in a crouched position" height="400">
         </div>
         <div class="grid-item-content">
-          <p>f</p>
-        </div>
-        <div class="grid-item-content">
-        <h3>Haven is one such individual.</h3>
+          <h3>Haven is one such individual.</h3>
           <p>She is passionate about helping others, partially because of her past, but mainly because it is simply her nature. Her lifelong goal is to be the highest-ranked hero, so she can help the most people possible.</p>
           <p>However, because of her history and lack of powers, she is rejected from the industry. In an interview with a certain higher-up, she will allow Haven into the program she runs if Haven participates and performs well in an upcoming tournament event for trainees from different hero program; her appearance as an underdog must be impressive enough so admitting her into the program will be treated as a magnanimous decision and boost their public status.</p>
         </div>
@@ -297,6 +350,9 @@
           <p>and would be annoyingly haughty if she didn’t have the prowess to support her pride, and</p>
           <h3>Lumen, the the industry’s star trainee</h3>
           <p>who is widely judged to be a steep contender for the number one title. She loses to him, but her opponents and even other participants vouch for her to join the program, so the higher-up relents, and allows Haven to join her hero training program.</p>
+        </div>
+        <div class="grid-item-content" style="align-content:center;margin-left:150">
+          <img src="lumenchibi2.png" alt="chibi version of the character Lumen with blond hair and white costume, hands clasped" height="400">
         </div>
       </div>
     </div>
@@ -313,15 +369,24 @@
         </ul>
       </div>
     </footer>
+    <!--
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      -->
     <script>
-// Get the button, and when the user clicks on it, execute myFunction
-document.getElementById("myBtn").onclick = function() {myFunction()};
+      // Get the button, and when the user clicks on it, execute myFunction
+      document.getElementById("myBtn").onclick = function () {
+        myFunction()
+      };
 
-/* myFunction toggles between adding and removing the show class, which is used to hide and show the dropdown content */
-function myFunction() {
-  document.getElementById("myDropdown").classList.toggle("show");
-  document.getElementById("myBtn").classList.toggle("btnshow")
-}
-</script>
+      /* myFunction toggles between adding and removing the show class, which is used to hide and show the dropdown content */
+      function myFunction () {
+        document.getElementById("myDropdown").classList.toggle("show");
+        document.getElementById("myBtn").classList.toggle("btnshow")
+      }
+    </script>
   </body>
 </html>
