@@ -20,7 +20,6 @@
         font-size: 1.5em;
         color: #211E1F;
         max-width: 1440px;
-        padding: 0;
       }
 
       h1 {
@@ -72,6 +71,13 @@
         color: #FFFFFF;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      */
       nav ul li a {
         display: block;
         color: white;
@@ -99,6 +105,13 @@
         font-size: 1.5em;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      */
       .dropbtn {
         background-color: #211E1F;
         color: white;
@@ -151,6 +164,13 @@
         background-color: #883BF4
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/tags/tag_footer.asp
+Author: W3Schools
+Name: HTML <footer> Tag
+Description: How to use the footer tag in HTML
+Date retrieved: Nov 20, 2026
+      */
       footer {
         display: grid;
         grid-template-columns: auto auto;
@@ -190,6 +210,13 @@
         font-weight: 600;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/tags/tag_button.asp
+Author: W3Schools
+Name: HTML <button> Tag
+Description: How to creat a button in HTML using the button tag
+Date retrieved: Nov 19, 2026
+      */
       .button a {
         background-color: #883BF4;
         border: none;
@@ -216,10 +243,24 @@
       }
 
       .containertitle {
+        /*
+      Code copied from: https://www.w3schools.com/css/css_background_image.asp
+Author: W3Schools
+Name: CSS Background Image
+Description: How to set images as a background
+Date retrieved: Dec 1, 2026
+      */
         background-image: url("title.png");
         background-size: contain;
         background-repeat: no-repeat;
-        background-color: rgba(255,255,255,0.4);
+        /*
+      Code copied from: https://blog.jim-nielsen.com/2025/background-image-opacity-css/
+Author: Jim Nielsen
+Name: Background Image Opacity in CSS
+Description: How to change the opacity of a background image
+Date retrieved: Dec 8, 2026
+      */
+        background-color: rgba(255, 255, 255, 0.4);
         background-blend-mode: lighten;
         max-width: 1440px;
         padding-top: 100px;
@@ -232,7 +273,7 @@
         background-image: url("city.png");
         background-size: contain;
         background-repeat: no-repeat;
-        background-color: rgb(0,0,0,0.4);
+        background-color: rgb(0, 0, 0, 0.4);
         background-blend-mode: multiply;
         padding-top: 100px;
         padding-bottom: 100px;
@@ -316,19 +357,34 @@
         z-index: 0;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/cssref/css_pr_rotate.php
+Author: W3Schools
+Name: CSS rotate Property
+Description: How to use change rotatino of an element using rotate property in CSS
+Date retrieved: Dec 1, 2026
+      */
       .rotateworld {
         rotate: -7.42deg;
         position: relative;
         z-index: -1;
-        top: -440px;
+        top: -370px;
         right: 5px;
+      }
+
+      .rotatecreator {
+        rotate: 3.04deg;
+        position: relative;
+        z-index: -1;
+        top: -570px;
+        left: 5px;
       }
 
       .line {
         position: relative;
         top: 20px;
       }
-      
+
       #titlecolor {
         color: #883BF4;
         font-size: 0.75em;
@@ -343,12 +399,26 @@
       <nav>
         <ul>
           <div id="name">
-            <li style="float:left" body="font-family:Audiowide">DAYBREAK</li>
+            <li style="float:left;" body="font-family:Audiowide">DAY<span style="color:#883BF4">BREAK</span></li>
           </div>
           <li><a href="about.html">ABOUT</a></li>
+          <!--
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      -->
           <div class="dropdown">
             <li id="myBtn" class="dropbtn">CAST</li>
             <div id="myDropdown" class="dropdown-content">
+              <!--
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      -->
               <a href="haven.html">HAVEN</a>
               <a href="violet.html">VIOLET</a>
               <a href="lumen.html">LUMEN</a>
@@ -360,7 +430,8 @@
       </nav>
     </div>
     <div class="containertitle">
-      <h1>DAY<div id="titlecolor">BREAK</div></h1>
+      <h1>DAY<div id="titlecolor">BREAK</div>
+      </h1>
     </div>
     <div class="container1">
       <div class="containersub">
@@ -372,12 +443,20 @@
     </div>
     <div class="containerbody">
       <h2 style="margin-right:80">THE WORLD</h2>
-      <img class="line" src="rightline.png" alt="description of image">
+      <img class="line" src="rightline.png" alt="purple line with a diamond on the right end">
       <div class="container2">
         <div class="grid-item-content">
-          <img src="havensheet.png" alt="description of image" width="550">
-          <div class="rotateworld"><svg width="550" height="440" xmlns="http://www.w3.org/2000/svg">
-              <rect width="550" height="440" x="10" y="10" rx="0" ry="0" fill="#883BF4" />
+          <img src="daycity.png" alt="bird's eye view of an illustrated city with water and mountains in the distance" width="550">
+          <div class="rotateworld">
+            <!--
+      Code copied from: https://www.w3schools.com/graphics/svg_rect.asp
+Author: W3Schools
+Name: SVG <rect>
+Description: Providing code examples for how to code a rectangle shape
+Date retrieved: Dec 1, 2026
+      -->
+            <svg width="550" height="380" xmlns="http://www.w3.org/2000/svg">
+              <rect width="550" height="380" x="10" y="10" rx="0" ry="0" fill="#883BF4" />
             </svg>
           </div>
         </div>
@@ -389,7 +468,7 @@
       </div>
     </div>
     <div class="container1" style="text-align:right">
-      <img class="line" src="leftline.png" alt="description of image">
+      <img class="line" src="leftline.png" alt="purple line with a diamond on the left end">
       <h2 style="margin-left:95">OUR HEROES</h2>
       <div class="container3">
         <a href="haven.html">
@@ -414,17 +493,17 @@
     </div>
     <div class="container1">
       <h2 style="margin-right:80">THE CREATOR</h2>
-      <img class="line" src="rightline.png" alt="description of image" width="530">
+      <img class="line" src="rightline.png" alt="purple line with a diamond on the right end" width="530">
       <div class="container2">
         <div class="grid-item-content">
-          <p>A long time ago, humans evolved, and now majority of this world’s population are born with superpowers. First, villains had emerged from the fray, but heroes had countered them soon after, developing into a recognized field for the purpose of making the world a better place.</p>
-          <p>Each hero is ranked based on their performance, but popularity is not ignored. Nearly all strive for the coveted position at the very top of the highest ranking, the absolute title of number one.</p>
-          <div class="button"><a href="story.html">LEARN MORE</a></div>
+          <p>Julianna Zhan is a Global Business and Digital Arts student at the University of Waterloo. When designing, the main thing she aims for is interesting or cool, and combines graphic design and illustration to create whatever ideas she comes up with based on that one goal.</p>
+          <p>If not spending hours hunched over her desk on Figma, she is hunched over her desk drawing on Clip Studio Paint or scrolling social media to see what her favourite fandoms are up to.</p>
+          <div class="button"><a href="about.html">LEARN MORE</a></div>
         </div>
-        <div class="grid-item-content">
-          <img src="havensheet.png" alt="description of image" width="550">
-          <div class="rotateworld"><svg width="550" height="440" xmlns="http://www.w3.org/2000/svg">
-              <rect width="550" height="440" x="10" y="10" rx="0" ry="0" fill="#883BF4" />
+        <div class="grid-item-content" style="margin-bottom:100">
+          <img src="pfp.png" alt="description of image" width="550">
+          <div class="rotatecreator"><svg width="550" height="550" xmlns="http://www.w3.org/2000/svg">
+              <rect width="550" height="550" x="10" y="10" rx="0" ry="0" fill="#883BF4" />
             </svg>
           </div>
         </div>
@@ -432,17 +511,24 @@
     </div>
     <footer>
       <div class="grid-item-content" style="align-content:center">
-        <img src="city.png" alt="description of image" height="250px">
+        <img src="titletransparent.png" alt="description of image" width="550px">
       </div>
-      <div class="grid-item-content">
+      <div class="grid-item-content" style="margin-left:230">
         <p style="font-size:1.5em">Contact</p>
         <ul>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">j43zhan@uwaterloo.ca</li>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">(1)647-891-1288</li>
+          <li><a href="mailto:j43zhan@uwaterloo.ca"><img src="email.png" alt="white icon of an envelope" height="20" style="margin-right:20px">j43zhan@uwaterloo.ca</a></li>
+          <li><img src="phone.png" alt="white icon of a telephone" height="25" style="margin-right:20px">(1)647-891-1288</li>
           <li>Find these characters on <a href="https://artfight.net/~Jazzies-Stuff"><u>Artfight!</u></a></li>
         </ul>
       </div>
     </footer>
+    <!--
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      -->
     <script>
       // Get the button, and when the user clicks on it, execute myFunction
       document.getElementById("myBtn").onclick = function () {
