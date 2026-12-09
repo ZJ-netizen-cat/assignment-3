@@ -12,7 +12,7 @@
         font-size: 16px;
       }
 
-      body {
+       body {
         font-family: "Sofia Sans", sans-serif;
         font-optical-sizing: auto;
         font-weight: 400;
@@ -147,10 +147,10 @@
         background-color: #883BF4
       }
 
-      footer {
+       footer {
         display: grid;
-        grid-template-columns: auto auto auto;
-        gap: 100px;
+        grid-template-columns: auto auto;
+        gap: auto;
         align-content: center;
         background-color: #211E1F;
         color: white;
@@ -158,6 +158,9 @@
         padding-right: 120px;
         padding-top: 30px;
         padding-bottom: 30px;
+        text-align: left;
+        text-decoration: none;
+        margin-bottom: 30px;
       }
 
       footer ul {
@@ -168,22 +171,17 @@
       footer ul li {
         color: #FFFFFF;
         margin-bottom: 30px;
+        display: block;
       }
 
       footer ul li a {
-        display: block;
         color: white;
         text-align: left;
         text-decoration: none;
         margin-bottom: 30px;
       }
 
-      footer ul li a:hover:not(.active) {
-        color: #883BF4;
-        font-weight: 600;
-      }
-
-      footer ul li a.active {
+      footer ul li a:hover {
         color: #883BF4;
         font-weight: 600;
       }
