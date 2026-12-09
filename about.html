@@ -65,9 +65,23 @@
         width: 1440px;
         background-color: #211E1F;
         position: fixed;
+        /*
+        Code copied from: https://www.w3schools.com/css/css_z-index.asp
+Author: W3Schools
+Name: CSS The z-index Property
+Description: specifies the stack order of positioned elements
+Date retrieved: Dec 1, 2026
+        */
         z-index: 1;
       }
-
+      
+      /*
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      */
       nav ul {
         margin-left: 120px;
         margin-right: 120px;
@@ -108,6 +122,13 @@
         font-size: 1.5em;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      */
       .dropbtn {
         background-color: #211E1F;
         color: white;
@@ -160,6 +181,13 @@
         background-color: #883BF4
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/tags/tag_footer.asp
+Author: W3Schools
+Name: HTML <footer> Tag
+Description: How to use the footer tag in HTML
+Date retrieved: Nov 20, 2026
+      */
       footer {
         display: grid;
         grid-template-columns: auto auto;
@@ -228,6 +256,15 @@
         background-image: url("cover.png");
         background-size: cover;
         background-repeat: no-repeat;
+         /*
+      Code copied from: https://www.w3schools.com/css/css_background_image.asp
+Author: W3Schools
+Name: CSS Background Image
+Description: How to set images as a background
+Date retrieved: Dec 1, 2026
+      */
+         background-color: rgba(255, 255, 255, 0.4);
+        background-blend-mode: lighten;
         padding-top: 100px;
         margin-bottom: 100px;
         width: 100%;
@@ -293,9 +330,27 @@
         max-width: 550px;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/cssref/css_pr_rotate.php
+Author: W3Schools
+Name: CSS rotate Property
+Description: How to use change rotatino of an element using rotate property in CSS
+Date retrieved: Dec 1, 2026
+      */
       .rotateworld {
         rotate: -7.42deg;
+        position: relative;
         z-index: -1;
+        top: -370px;
+        right: 5px;
+      }
+      
+      .rotatecreator {
+        rotate: 3.04deg;
+        position: relative;
+        z-index: -1;
+        top: -570px;
+        left: 5px;
       }
       
       .skill {
@@ -307,12 +362,18 @@
        .line {
         position: relative;
         top: 20px;
-         z-index: 0;
       }
     </style>
   </head>
   <body>
     <div class="containernav">
+       <!--
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      -->
       <nav>
         <ul>
           <div id="name">
@@ -337,13 +398,23 @@
     </div>
     <div class="container1">
       <h2 style="margin-right:100">THE CREATOR</h2>
-      <img class="line" src="rightlinesmall.png" alt="description of image" width="480">
+      <img class="line" src="rightlinesmall.png" alt="purple line with diamond on right end" width="480">
       <div class="container2">
         <div class="grid-item-content">
-          <img src="pfp.png" alt="description of image" width="550">
+          <img src="pfp.png" alt="greyscale bust illustration of a black-haired girl with glasses against a purple background" width="550">
+          <div class="rotateworld">
+            <svg width="550" height="550" xmlns="http://www.w3.org/2000/svg">
+              <rect width="550" height="550" x="10" y="10" rx="0" ry="0" fill="#883BF4" />
+            </svg>
+        </div>
         </div>
          <div class="grid-item-content">
-          <img src="city.png" alt="description of image" width="550">
+          <img src="cat.png" alt="a ragdoll cat lying on its stomach on a chair" width="550">
+           <div class="rotatecreator">
+            <svg width="550" height="550" xmlns="http://www.w3.org/2000/svg">
+              <rect width="550" height="550" x="10" y="10" rx="0" ry="0" fill="#883BF4" />
+            </svg>
+        </div>
         </div>
       </div>
       <h4 style="display:inline;margin-right:30px;background-color:#883BF4">WRITER</h4>

@@ -58,13 +58,35 @@
         padding: 10px 15px;
         display: inline;
         float: left;
+        /*
+        Code copied from: class
+Author: Greg Smith
+Name: clear
+Description: sets headers to vertical align
+Date retrieved: Dec 1, 2026
+        */
         clear: both !important;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      */
       nav {
         width: 1440px;
         background-color: #211E1F;
         position: fixed;
+        /*
+        Code copied from: https://www.w3schools.com/css/css_z-index.asp
+Author: W3Schools
+Name: CSS The z-index Property
+Description: specifies the stack order of positioned elements
+Date retrieved: Dec 1, 2026
+        */
+
         z-index: 1;
       }
 
@@ -109,6 +131,13 @@
         font-size: 1.5em;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      */
       .dropbtn {
         background-color: #211E1F;
         color: white;
@@ -159,6 +188,13 @@
         color: white;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/tags/tag_footer.asp
+Author: W3Schools
+Name: HTML <footer> Tag
+Description: How to use the footer tag in HTML
+Date retrieved: Nov 20, 2026
+      */
       footer {
         display: grid;
         grid-template-columns: auto auto;
@@ -199,12 +235,19 @@
       }
 
       .containernav {
-        background-color: #211E1F;
+        background-color: white;
         width: 100%;
-        height: 85px;
+        height: 100px;
       }
 
-      .containerbody {
+      .containertitle {
+        /*
+      Code copied from: https://www.w3schools.com/css/css_background_image.asp
+Author: W3Schools
+Name: CSS Background Image
+Description: How to set images as a background
+Date retrieved: Dec 1, 2026
+      */
         background-image: url("havensplash.png");
         background-size: contain;
         background-repeat: no-repeat;
@@ -213,7 +256,16 @@
         margin-bottom: 100px;
         padding-left: 120px;
         padding-right: 120px;
-        color: white;
+      }
+
+      .containerbody {
+        background-color: #FFD1C2;
+        padding-top: 100px;
+        padding-bottom: 100px;
+        margin-bottom: 100px;
+        padding-left: 120px;
+        padding-right: 120px;
+        color: #211E1F;
       }
 
       .containersub {
@@ -278,18 +330,17 @@
         gap: 30px;
         text-align: center;
       }
-      
+
       .skill {
         display: block;
         clear: both;
       }
-      
-       .line {
+
+      .line {
         position: relative;
         top: 20px;
-         z-index: 0;
       }
-      
+
       #hero {
         display: block;
         float: right;
@@ -297,7 +348,7 @@
         top: -80px;
         left: -10px;
       }
-      
+
       #sub {
         position: relative;
         left: 150px;
@@ -307,6 +358,13 @@
   </head>
   <body>
     <div class="containernav">
+      <!--
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      -->
       <nav>
         <ul>
           <div id="name">
@@ -326,7 +384,7 @@
         </ul>
       </nav>
     </div>
-    <div class="containerbody" style="padding-bottom:0">
+    <div class="containertitle" style="padding-bottom:0">
       <div class="container3">
         <div class="grid-item-content">
           <h4 style="background-color:#D62A27;margin-bottom:0">STUBBORN</h4>
@@ -343,38 +401,40 @@
         <h3 style="color:#FFD1C2">The embodiment of a true hero</h3>
       </div>
       <h2 style="margin-right:90">ABOUT</h2>
-      <img class="line" src="redrightline.png" alt="description of image">
+      <img class="line" src="redrightline.png" alt="red line with diamond on right end">
       <div class="container2">
         <div class="grid-item-content">
           <h4>POWER</h4>
-            <p class="skill">None</p>
+          <p class="skill">None</p>
           <h4>ABILITIES</h4>
-            <p class="skill">Various forms of martial arts (boxing, judo, taekwondo, etc.), mean right hook</p>
+          <p class="skill">Various forms of martial arts (boxing, judo, taekwondo, etc.), mean right hook</p>
           <h4>LIKES</h4>
-           <p class="skill">Training, jewelry (particularly earrings), cool jackets, big plushies</p>
+          <p class="skill">Training, jewelry (particularly earrings), cool jackets, big plushies</p>
           <h4>DISLIKES</h4>
           <p class="skill">Carelessness, being alone, cooking</p>
         </div>
         <div class="grid-item-content" style="align-content:center">
-          <img src="city.png" alt="description of image" width="550">
+          <img src="havenskills.png" alt="red skill web with intellect, speed, range, strength, stamina, strength; strength and stamina have the most" width="550">
         </div>
       </div>
-      <img src="havensheet.png" alt="description of image" width="100%">
+      <img src="havensheet.png" alt="character sheet of the character Haven" width="100%">
       <h3>Outgoing, openhearted, extremely friendly to the few who approach rather than avoid her.</h3>
       <p>Haven is the embodiment of a true hero stripped down to its base. As stubbornly determined as any other typical shounen protagonist, she hopes to be at least half as inspiring. She wants to help people above all else, even if they may be criminals/villains. Loneliness can be turn anyone into a monster, but having even one person that listens, that you can rely on, that fights for you no matter what, can be a saving grace.</p>
       <p>Although she leans towards more brutal methods by necessity, she heavily disapproves of unnecessary violence, using her fists as a last resort. Haven can be selfish at times, prioritizing her own goals over anything else, and will fight all-out for it, since she thinks it is the better outcome, so thank god that it usually is.</p>
     </div>
     <div class="containerbody">
-      <img class="line" src="redleftline.png" alt="description of image">
+      <img class="line" src="redleftline.png" alt="red line with diamond on left end">
       <h2 style="text-align:right;margin-left:80">BACKSTORY</h2>
       <div class="container2">
         <div class="grid-item-content">
           <h3>When her powers fail to manifest as a child,</h3>
           <p>Haven's mother leaves (abandons) her family to focus solely on her responsibilities as a hero. Later, before eventually succumbing to deadly illness, her father sends her back to the care of her mother. Their relation is kept secret, Haven's mother stating that it is for her own safety, and continues to be hidden after her mother dies saving Haven from a villain attack.</p>
         </div>
-        <div class="grid-item-content">
+        <div class="grid-item-content" style="align-content:center;margin-left:100">
+          <img src="havenchibi.png" alt="chibi version of the character Haven with red hair and jacket, fist pumping and grinning" height="400">
         </div>
-        <div class="grid-item-content">
+        <div class="grid-item-content" style="align-content:center;margin-left:90">
+          <img src="violetchibi.png" alt="chibi version of the character Violet with black hair and purple top, in a crouched position" height="400">
         </div>
         <div class="grid-item-content">
           <h3>Perceived by the public to have caused the death of a beloved hero,</h3>
@@ -386,21 +446,24 @@
           <p>If she participates and performs well in an upcoming tournament event; her appearance as an underdog must be impressive enough so admitting her into the industry will be treated as a magnanimous decision and boost their public status.</p>
           <p>Haven is slightly awed by Violet while fighting her in the tournament and pesters her into becoming 'partners in heroics'.</p>
         </div>
+        <div class="grid-item-content" style="align-content:center;margin-left:150">
+          <img src="lumenchibi2.png" alt="chibi version of the character Lumen with blond hair and white costume, hands clasped" height="400">
+        </div>
       </div>
     </div>
     <div class="container1">
       <h2 style="margin-right:90">RELATIONSHIPS</h2>
-      <img class="line" src="redrightlinesmall.png" alt="description of image">
+      <img class="line" src="redrightlinesmall.png" alt="red line with diamond on the right end">
       <div class="container2">
         <a href="violet.html">
           <div class="grid-item-hero" style="border:3px solid #883BF4">
-            <img src="city.png" alt="description of image" height="150">
+            <img src="violethead.png" alt="front angle headshot of character Violet" width="250">
             <p>VIOLET</p>
           </div>
         </a>
         <a href="lumen.html" id="lumen">
           <div class="grid-item-hero" style="border:3px solid #F3D13A">
-            <img src="city.png" alt="description of image" height="150">
+            <img src="lumenhead.png" alt="front angle headshot of character Lumen" width="250">
             <p>LUMEN</p>
           </div>
         </a>
@@ -418,17 +481,24 @@
     </div>
     <footer>
       <div class="grid-item-content" style="align-content:center">
-        <img src="city.png" alt="description of image" height="250px">
+        <img src="titletransparent.png" alt="description of image" width="550px">
       </div>
-      <div class="grid-item-content">
+      <div class="grid-item-content" style="margin-left:230">
         <p style="font-size:1.5em">Contact</p>
         <ul>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">j43zhan@uwaterloo.ca</li>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">(1)647-891-1288</li>
-          <li>Find these characters on<a href="https://artfight.net/~Jazzies-Stuff"><u>Artfight!</u></a></li>
+          <li><a href="mailto:j43zhan@uwaterloo.ca"><img src="email.png" alt="white icon of an envelope" height="20" style="margin-right:20px">j43zhan@uwaterloo.ca</a></li>
+          <li><img src="phone.png" alt="white icon of a telephone" height="25" style="margin-right:20px">(1)647-891-1288</li>
+          <li>Find these characters on <a href="https://artfight.net/~Jazzies-Stuff"><u>Artfight!</u></a></li>
         </ul>
       </div>
     </footer>
+    <!--
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      -->
     <script>
       // Get the button, and when the user clicks on it, execute myFunction
       document.getElementById("myBtn").onclick = function () {

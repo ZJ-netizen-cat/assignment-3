@@ -56,15 +56,23 @@
         width: 1440px;
         background-color: #211E1F;
         position: fixed;
+        /*
+        Code copied from: https://www.w3schools.com/css/css_z-index.asp
+Author: W3Schools
+Name: CSS The z-index Property
+Description: specifies the stack order of positioned elements
+Date retrieved: Dec 1, 2026
+        */
+
         z-index: 1;
       }
 
       /*
       Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
-Author: W3Schools
-Name: CSS Horizontal Navigation Bar
-Description: How to code a horizontal navigation bar in CSS with different attributes
-Date retrieved: Nov 17, 2026
+      Author: W3Schools
+      Name: CSS Horizontal Navigation Bar
+      Description: How to code a horizontal navigation bar in CSS with different attributes
+      Date retrieved: Nov 17, 2026
       */
       nav ul {
         margin-left: 120px;
@@ -208,9 +216,9 @@ Date retrieved: Nov 20, 2026
       }
 
       .containernav {
-        background-color: #211E1F;
+        background-color: white;
         width: 100%;
-        height: 85px;
+        height: 100px;
       }
 
       .containertitle {
@@ -356,19 +364,20 @@ Date retrieved: Nov 23, 2026
         </div>
       </div>
     </div>
-    <footer>
+     <footer>
       <div class="grid-item-content" style="align-content:center">
-        <img src="city.png" alt="description of image" height="250px">
+        <img src="titletransparent.png" alt="description of image" width="550px">
       </div>
-      <div class="grid-item-content">
+      <div class="grid-item-content" style="margin-left:230">
         <p style="font-size:1.5em">Contact</p>
         <ul>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">j43zhan@uwaterloo.ca</li>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">(1)647-891-1288</li>
-          <li>Find these characters on<a href="https://artfight.net/~Jazzies-Stuff"><u>Artfight!</u></a></li>
+          <li><a href="mailto:j43zhan@uwaterloo.ca"><img src="email.png" alt="white icon of an envelope" height="20" style="margin-right:20px">j43zhan@uwaterloo.ca</a></li>
+          <li><img src="phone.png" alt="white icon of a telephone" height="25" style="margin-right:20px">(1)647-891-1288</li>
+          <li>Find these characters on <a href="https://artfight.net/~Jazzies-Stuff"><u>Artfight!</u></a></li>
         </ul>
       </div>
     </footer>
+
     <!--
       Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
 Author: W3Schools

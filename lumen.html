@@ -58,6 +58,13 @@
         padding: 10px 15px;
         display: inline;
         float: left;
+        /*
+        Code copied from: class
+Author: Greg Smith
+Name: clear
+Description: sets headers to vertical align
+Date retrieved: Dec 1, 2026
+        */
         clear: both !important;
       }
 
@@ -65,9 +72,23 @@
         width: 1440px;
         background-color: #211E1F;
         position: fixed;
+        /*
+        Code copied from: https://www.w3schools.com/css/css_z-index.asp
+Author: W3Schools
+Name: CSS The z-index Property
+Description: specifies the stack order of positioned elements
+Date retrieved: Dec 1, 2026
+        */
         z-index: 1;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      */
       nav ul {
         margin-left: 120px;
         margin-right: 120px;
@@ -109,6 +130,13 @@
         font-size: 1.5em;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      */
       .dropbtn {
         background-color: #211E1F;
         color: white;
@@ -159,6 +187,13 @@
         color: white;
       }
 
+      /*
+      Code copied from: https://www.w3schools.com/tags/tag_footer.asp
+Author: W3Schools
+Name: HTML <footer> Tag
+Description: How to use the footer tag in HTML
+Date retrieved: Nov 20, 2026
+      */
       footer {
         display: grid;
         grid-template-columns: auto auto;
@@ -204,7 +239,14 @@
         height: 85px;
       }
 
-      .containerbody {
+      .containertitle {
+        /*
+      Code copied from: https://www.w3schools.com/css/css_background_image.asp
+Author: W3Schools
+Name: CSS Background Image
+Description: How to set images as a background
+Date retrieved: Dec 1, 2026
+      */
         background-image: url("lumentitle.png");
         background-size: contain;
         background-repeat: no-repeat;
@@ -212,7 +254,15 @@
         margin-bottom: 100px;
         padding-left: 120px;
         padding-right: 120px;
-        color: white;
+      }
+
+      .containerbody {
+        background-color: #FFFADE;
+        padding-top: 100px;
+        margin-bottom: 100px;
+        padding-left: 120px;
+        padding-right: 120px;
+        color: #211E1F;
       }
 
       .containersub {
@@ -276,18 +326,17 @@
         gap: 30px;
         text-align: center;
       }
-      
+
       .skill {
         display: block;
         clear: both;
       }
-      
-       .line {
+
+      .line {
         position: relative;
         top: 20px;
-         z-index: 0;
       }
-      
+
       #hero {
         display: block;
         float: right;
@@ -295,7 +344,7 @@
         top: -80px;
         left: -10px;
       }
-      
+
       #sub {
         position: relative;
         left: 150px;
@@ -304,6 +353,13 @@
   </head>
   <body>
     <div class="containernav">
+      <!--
+      Code copied from: https://www.w3schools.com/css/css_navbar_horizontal.asp
+Author: W3Schools
+Name: CSS Horizontal Navigation Bar
+Description: How to code a horizontal navigation bar in CSS with different attributes
+Date retrieved: Nov 17, 2026
+      -->
       <nav>
         <ul>
           <div id="name">
@@ -323,7 +379,7 @@
         </ul>
       </nav>
     </div>
-    <div class="containerbody">
+    <div class="containertitle">
       <div class="container3">
         <div class="grid-item-content">
           <h4 style="background-color:#F3D13A;color:#211E1F;margin-bottom:0">RADIANT</h4>
@@ -339,8 +395,8 @@
       <div class="containersub">
         <h3 style="color:#FFF6C0">The prodigy hero, worshipped like the sun itself</h3>
       </div>
-       <h2 style="margin-right:90">ABOUT</h2>
-      <img class="line" src="yellowrightlinebig.png" alt="description of image">
+      <h2 style="margin-right:90">ABOUT</h2>
+      <img class="line" src="yellowrightlinebig.png" alt="yellow line with diamond on right end">
       <div class="container2">
         <div class="grid-item-content">
           <h4>POWER</h4>
@@ -353,25 +409,27 @@
           <p class="skill">Taking breaks, rainy days, the colour of his hair</p>
         </div>
         <div class="grid-item-content" style="align-content:center">
-          <img src="city.png" alt="description of image" width="550">
+          <img src="lumenskills.png" alt="yellow skill web with intellect, spped, range, strength, stamina; speed and range are the most" width="550">
         </div>
       </div>
-      <img src="lumensheet.png" alt="description of image" width="100%">
+      <img src="lumensheet.png" alt="character sheet of Lumen with him in his hero costume and civilian clothing" width="100%">
       <h3>Kind, romantic, infinitely charismatic.</h3>
       <p>Anyone would have a hard time catching Lumen without a serene smile on his face, always aiming to please. It seems like little fazes the heroes' poster boy, but one of these days, he's going to hit his limit.</p>
       <p>Despite falling in love very easily, he doesn't open up about himself at all, which causes nearly all of his relationships to fall through, no matter his deep sincerity to love his partners and desire to be loved back. Lumen wants to become a highly ranked hero for various reasons, but most prominently is for redemption. His hair was originally black, but as he used powers more, it got lighter.</p>
     </div>
     <div class="containerbody">
-      <img class="line" src="yellowleftline.png" alt="description of image">
+      <img class="line" src="yellowleftline.png" alt="yellow line with diamond on left end">
       <h2 style="margin-left:90">BACKSTORY</h2>
       <div class="container2">
         <div class="grid-item-content">
           <h3>Lumen's stepfather sees his potential as a great hero when his powers emerge as a child.</h3>
           <p>As his birth father dies before he is born. He puts Lumen through countless experiments to test the true extent of his powers and harsh training to push his limits. Lumen doesn't see anyone other than his stepfather and occasionally his still grieving mother that much, including his older brother, staying in the basement and skipping school most days. </p>
         </div>
-        <div class="grid-item-content">
+        <div class="grid-item-content" style="align-content:center;margin-left:100">
+          <img src="havenchibi.png" alt="chibi version of the character Haven with red hair and jacket, fist pumping and grinning" height="400">
         </div>
-        <div class="grid-item-content">
+        <div class="grid-item-content" style="align-content:center;margin-left:90">
+          <img src="violetchibi.png" alt="chibi version of the character Violet with black hair and purple top, in a crouched position" height="400">
         </div>
         <div class="grid-item-content">
           <h3>His brother resolves to get them out of this house for good</h3>
@@ -381,7 +439,10 @@
         <div class="grid-item-content">
           <h3>Lumen saves a crowd of people from falling debris caused by a desperate villain on the run</h3>
           <p>While he is walking outside to calm himself down after his brother blames him for all that happened after getting taken to the hospital. He gets offers from multiple hero program schools, but takes the one from a former villain who is more willing to concede to his demands; his association/publicity for his siblings' guaranteed safety and security. </p>
-<p>With powers so advanced for his age, he is branded 'the next top hero' and the industry's golden boy. He defeats Haven in the tournament, but is impressed with her perseverance.</p>
+          <p>With powers so advanced for his age, he is branded 'the next top hero' and the industry's golden boy. He defeats Haven in the tournament, but is impressed with her perseverance.</p>
+        </div>
+        <div class="grid-item-content" style="align-content:center;margin-left:150">
+          <img src="lumenchibi2.png" alt="chibi version of the character Lumen with blond hair and white costume, hands clasped" height="400">
         </div>
       </div>
     </div>
@@ -390,38 +451,52 @@
       <img src="yellowrightlinesmall.png" alt="description of image">
       <div class="container2">
         <a href="haven.html">
-        <div class="grid-item-hero" style="border:3px solid #D62A27">
-          <img src="city.png" alt="description of image" height="150">
-          <p>HAVEN</p>
-        </div>
-          </a>
+          <div class="grid-item-hero" style="border:3px solid #D62A27">
+            <img src="havenhead.png" alt="front angle headshot of character Haven" width="250">
+            <p>HAVEN</p>
+          </div>
+        </a>
         <a href="violet.html" id="violet">
-        <div class="grid-item-hero" style="border:3px solid #883BF4">
-          <img src="city.png" alt="description of image" height="150">
-          <p>VIOLET</p>
-        </div>
-          </a>
+          <div class="grid-item-hero" style="border:3px solid #883BF4">
+            <img src="violethead.png" alt="front angle headshot of character Violet" width="250">
+            <p>VIOLET</p>
+          </div>
+        </a>
         <div class="grid-item-content">
           <p>Always impressed by her, understands why things didn't work out and is used to it, supports her goal but won't back down from his own.</p>
-          </div>
+        </div>
         <div class="grid-item-content">
           <p>Wary of her, knows she's hiding something but won't push. An effective hero, if a little too aggressive. Envies her and Haven's relationship, how easy it seems for them.</p>
-          </div>
+        </div>
       </div>
     </div>
+    <!--
+      Code copied from: https://www.w3schools.com/tags/tag_footer.asp
+Author: W3Schools
+Name: HTML <footer> Tag
+Description: How to use the footer tag in HTML
+Date retrieved: Nov 20, 2026
+      -->
     <footer>
       <div class="grid-item-content" style="align-content:center">
-        <img src="city.png" alt="description of image" height="250px">
+        <img src="titletransparent.png" alt="description of image" width="550px">
       </div>
-      <div class="grid-item-content">
+      <div class="grid-item-content" style="margin-left:230">
         <p style="font-size:1.5em">Contact</p>
         <ul>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">j43zhan@uwaterloo.ca</li>
-          <li><img src="city.png" alt="description of image" height="15" style="margin-right:20px">(1)647-891-1288</li>
-          <li>Find these characters on<a href="https://artfight.net/~Jazzies-Stuff"><u>Artfight!</u></a></li>
+          <li><a href="mailto:j43zhan@uwaterloo.ca"><img src="email.png" alt="white icon of an envelope" height="20" style="margin-right:20px">j43zhan@uwaterloo.ca</a></li>
+          <li><img src="phone.png" alt="white icon of a telephone" height="25" style="margin-right:20px">(1)647-891-1288</li>
+          <li>Find these characters on <a href="https://artfight.net/~Jazzies-Stuff"><u>Artfight!</u></a></li>
         </ul>
       </div>
     </footer>
+    <!--
+      Code copied from: https://www.w3schools.com/css/css_dropdowns.asp
+Author: W3Schools
+Name: CSS Dropdowns
+Description: How to code dropdowns in CSS to display a list of options
+Date retrieved: Nov 23, 2026
+      -->
     <script>
       // Get the button, and when the user clicks on it, execute myFunction
       document.getElementById("myBtn").onclick = function () {
